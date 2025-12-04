@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55511103059",
+    "project_id": "app-plantas-iot",
+    "storage_bucket": "app-plantas-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55511103059:android:84081fc11cf59e03d538a6",
+        "android_client_info": {
+          "package_name": "com.example.app_plantas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRJZSHPuOq6oY8o1jZ8LXuELvd1-2dLeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

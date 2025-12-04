@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plant-themed Palette -->
+    <color name="seed_green">#4CAF50</color> <!-- A vibrant green for primary actions -->
+    <color name="leaf_green_dark">#388E3C</color> <!-- A darker green for variants -->
+    <color name="soil_brown">#795548</color> <!-- An earthy brown for accents -->
+    <color name="sand_beige">#F5F5DC</color> <!-- A light, natural background color -->
+    <color name="water_blue">#2196F3</color> <!-- A touch of blue for water-related info -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="colorButton">@color/colorPrimary</color>
+
+    <!-- Material 3 Theming -->
+    <!-- Primary Color -->
+    <color name="colorPrimary">@color/seed_green</color>
+    <color name="colorOnPrimary">@color/white</color>
+    <color name="colorPrimaryContainer">#C8E6C9</color>
+    <color name="colorOnPrimaryContainer">#1B5E20</color>
+    <color name="colorPrimaryVariant">@color/leaf_green_dark</color>
+
+    <!-- Secondary Color -->
+    <color name="colorSecondary">@color/soil_brown</color>
+    <color name="colorOnSecondary">@color/white</color>
+    <color name="colorSecondaryContainer">#D7CCC8</color>
+    <color name="colorOnSecondaryContainer">#4E342E</color>
+    <color name="colorSecondaryVariant">@color/soil_brown</color>
+
+    <!-- Tertiary Color -->
+    <color name="colorTertiary">@color/water_blue</color>
+    <color name="colorOnTertiary">@color/white</color>
+    <color name="colorTertiaryContainer">#BBDEFB</color>
+    <color name="colorOnTertiaryContainer">#0D47A1</color>
+
+    <!-- Background & Surface -->
+    <color name="colorBackground">@color/sand_beige</color>
+    <color name="colorOnBackground">#3E2723</color>
+    <color name="colorSurface">@color/sand_beige</color>
+    <color name="colorOnSurface">#3E2723</color>
+    <color name="colorSurfaceVariant">#EFEBE9</color>
+    <color name="colorOnSurfaceVariant">#5D4037</color>
+    
+    <!-- Outline -->
+    <color name="colorOutline">#A1887F</color>
+</resources>

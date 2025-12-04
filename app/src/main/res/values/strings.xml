@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">App Plantas</string>
+
+    <!-- Drawer: open/close -->
+    <string name="nav_open">Abrir menú de navegación</string>
+    <string name="nav_close">Cerrar menú de navegación</string>
+
+    <!-- Contenido del main y títulos del menú -->
+    <string name="welcome_text">Bienvenido(a) 🌱</string>
+    <string name="menu_mis_plantas">Mis Plantas</string>
+    <string name="menu_estadisticas">Estadísticas</string>
+    <string name="menu_sensores">Sensores</string>
+    <string name="menu_logout">Cerrar Sesión</string>
+
+    <!-- Mensajes para Toasts -->
+    <string name="toast_mis_plantas">Mostrando tus plantas</string>
+    <string name="toast_estadisticas">Cargando estadísticas</string>
+    <string name="toast_sensores">Accediendo a sensores</string>
+
+    <!-- Header del Drawer -->
+    <string name="header_user_name">Usuario</string>
+    <string name="header_subtitle">Amante de las plantas</string>
+
+    <!-- ==== Textos para Login y Registro (AÑADIDOS) ==== -->
+
+    <!-- Pantalla de Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="login_icon_desc">Icono de una planta para la pantalla de login</string>
+    <string name="hint_email">Correo Electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_register_prompt">¿No tienes cuenta? Regístrate aquí</string>
+
+    <!-- Pantalla de Registro -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_illustration_desc">Ilustración de una persona cuidando plantas</string>
+    <string name="hint_password_min">Contraseña (mín. 6 caracteres)</string>
+    <string name="hint_password_confirm">Confirmar Contraseña</string>
+    <string name="register_button">Registrarse</string>
+    <string name="register_go_login">¿Ya tienes cuenta? Inicia Sesión</string>
+
+</resources>
